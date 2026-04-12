@@ -61,7 +61,7 @@ impl eframe::App for MyApp {
                                 self.result = format!("Результат: {xi}"); 
                                 } else {
                                         self.result = "Ошибка: введите число".into();
-                                    }
+                                     }
             }
             ui.label(&self.result);
         });
